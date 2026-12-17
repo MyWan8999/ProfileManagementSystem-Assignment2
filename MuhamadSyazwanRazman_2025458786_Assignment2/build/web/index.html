@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>My Personal Profile</h1>
+    <form action="ProfileServlet" method="POST">
+        <label>Name:</label><br>
+        <input type="text" name="name" required><br><br>
+
+        <label>Student ID:</label><br>
+        <input type="text" name="studentId" required><br><br>
+
+        <label>Program:</label><br>
+        <input type="text" name="program" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email" required><br><br>
+
+        <label>Hobbies:</label><br>
+        <input type="text" name="hobbies" required><br><br>
+
+        <label>Short Introduction:</label><br>
+        <textarea name="introduction" required></textarea><br><br>
+
+        <button type="submit">Submit Profile</button>
+        <p style="text-align: center; margin-top: 15px;">
+            <a href="viewProfiles.jsp">View All Profiles</a>
+        </p>
+    </form>
+</body>
+</html>
